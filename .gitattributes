@@ -1,0 +1,6 @@
+* text=auto
+*.png binary
+*.ttf binary
+scripts/vice_market_assets/OFL-Montserrat.txt -text -whitespace
+*.ps1 text eol=crlf
+*.svg text eol=lf

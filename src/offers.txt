@@ -1,0 +1,20 @@
+seashark|Boat|Seashark|18500|0|-1104.19|-2297.34|2.4
+dinghy|Boat|Dinghy|48500|0|-1104.19|-2297.34|2.4
+squalo|Boat|Squalo|165000|0|-1104.19|-2297.34|2.4
+marquis|Boat|Marquis|390000|0|-1104.19|-2297.34|2.4
+duster|Plane|Duster|125000|0|-4246.5|5549|108.15
+dodo|Plane|Dodo|295000|0|-4246.5|5549|108.15
+mammatus|Plane|Mammatus|340000|0|-4246.5|5549|108.15
+shamal|Plane|Shamal|1150000|0|-4246.5|5549|108.15
+nimbus|Plane|Nimbus|1850000|0|-4246.5|5549|108.15
+trailer|Home|Leonida Keys Trailer|45000|0|-2675.45|-6052.9|3.74|270|-2681.99|-6051.73|3.8|90
+motel|Home|Port Gellhorn Motel|60000|0|-5365.56|3490|66.3|299|-5369.95|3486.62|66.3|0
+bayside|Home|Bayside Apartment|180000|0|-466.6|1231.90|4.30|270|-474.82|1232.91|7.9|90
+lento|Home|Key Lento House|350000|0|-2347.99|-5564.83|3.06|330|-2348.99|-5566.56|4.2|0
+watson|Home|Watson Bay House|400000|0|-4590.25|-2926.61|5.73|60|-4580.72|-2932.11|5.9|0
+northern|Hangar|Northern Airfield|1500000|0|-4246.5|5549|108.15
+coffee|Business|Bump & Grind Coffee|25000|900|-1371.89|786.62|4.55
+wash|Business|RON Car Wash|60000|1800|-1986.52|197.81|3.35
+bar|Business|Riverbank Bar|120000|3600|-1220.63|-125.6|2.2
+anchor|Business|The Rusty Anchor|250000|6500|-2245.72|-5276.69|3.64
+customs|Business|Vice Auto Customs|450000|11000|-1618.1|397.96|3.3

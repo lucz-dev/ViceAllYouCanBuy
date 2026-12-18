@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-labelledby="name">
+  <title id="name">Palma Realty</title>
+  <defs>
+    <linearGradient id="sunset" x1=".16" y1=".04" x2=".75" y2="1">
+      <stop stop-color="#ffbf49"/>
+      <stop offset=".48" stop-color="#ff674e"/>
+      <stop offset="1" stop-color="#d31566"/>
+    </linearGradient>
+    <radialGradient id="rim">
+      <stop offset=".87" stop-color="#8f0339" stop-opacity="0"/>
+      <stop offset="1" stop-color="#8f0339" stop-opacity=".23"/>
+    </radialGradient>
+  </defs>
+  <circle cx="48" cy="48" r="47.5" fill="url(#sunset)"/>
+  <circle cx="48" cy="48" r="47.5" fill="url(#rim)"/>
+  <circle cx="66" cy="28" r="10" fill="#ffdf79"/>
+  <path d="M17 47l31-25 31 25" stroke="#fff9e9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path fill="#fff9e9" fill-rule="evenodd" d="M25 48l23-18 23 18v22q0 5-5 5H30q-5 0-5-5zM44 58l-2 10h12l-2-10a7.5 7.5 0 1 0-8 0z"/>
+</svg>

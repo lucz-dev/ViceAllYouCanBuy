@@ -1,0 +1,11 @@
+/target/
+/node_modules/
+*.log
+/dist/
+/build-bridge/
+/previews/*
+!/previews/icons.png
+!/previews/wake-keys.png
+!/previews/collection.png
+!/previews/gallery.png
+/tools/vice_estates_probe.luau

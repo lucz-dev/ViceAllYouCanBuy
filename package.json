@@ -1,0 +1,8 @@
+{
+  "name": "vice-all-you-can-buy",
+  "private": true,
+  "scripts": {"test": "node test-showroom.mjs && node test-estates.mjs && node test-market.mjs"},
+  "dependencies": {
+    "luau-web": "1.5.1"
+  }
+}
